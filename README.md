@@ -1,4 +1,4 @@
-# Reto #1 - Funciones en MySQL
+# Consulta de calificaciones
 
 ## Descripción
 
